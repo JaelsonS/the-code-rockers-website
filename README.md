@@ -23,3 +23,7 @@ Website oficial da banda **The Code Rockers**, desenvolvido com:
 1. Abrir a pasta no VS Code.
 2. Executar com Live Server ou abrir `index.html` no navegador.
 
+## Website publicado
+
+- Produção: `https://the-code-rockers-website.vercel.app`
+
